@@ -9,3 +9,4 @@ This page tracks the Steps for various breakfast items
 * [[Cocunut Chutney]]
 * [[Chana Dal Chutney]] - Kalla Parp Chutney
 * [[Tomato Chutney]]
+* [[Dhania (Coriander) or Pudina (Mint) Chutney]]
