@@ -2,5 +2,8 @@ Welcome to the Recipes wiki!
 
 ## Breakfast
 
+This page tracks the Steps for various breakfast items
 
-* [[Preparation]] - All steps and process to prepare for Breakfast
+* [[Idli & Dosa Batter]]
+* [[Sambhar]]
+* [[Cocunut Chutney]]
