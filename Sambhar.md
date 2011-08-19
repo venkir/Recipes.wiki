@@ -4,13 +4,13 @@ Ingredients:
 2. Haldi (turmeric powder)
 3. One Onion
 4. Two Tomatoes
-5. Cut Vegatables
+5. Cut any Vegetable into small pieces - Bhindi, Mulangi, Drumstick, or small brinjals
 6. Tamarind - Small portion, heat in water and use the water.
 
 
 Preparation:
 
-1. Add the toor dal and turmeric powder to pressure cooker with 4 cups of water. Wait till 4 whistles come from the cooker.
+1. Add the toor dal and turmeric powder to pressure cooker with 4 cups of water. Wait till 4 whistles come from the cooker, shut down the cooker.
 2. While it is cooling down, cut one big onion and two small tomatoes, Cut some curry leaves (Kaddi patta).
 3. In a Kadai, add oil, when it is hot, add a pinch of mustard seeds and couple of methi seeds and let it pop.
 4. Wait 3 minutes, add onions, let it fry for 5 minutes, then add tomatoes and curry leaves.
