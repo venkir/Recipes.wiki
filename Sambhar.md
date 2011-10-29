@@ -6,6 +6,10 @@ Ingredients:
 4. Two Tomatoes
 5. Cut any Vegetable into small pieces - Bhindi, Mulangi, Drumstick, or small brinjals
 6. Tamarind - Small portion, heat in water and use the water.
+7. Curry leaves
+8. Mustard seeds, Methi seeds, Salt to taste, a small pinch of sugar
+9. MTR Sambhar powder
+10. Coriander leaves
 
 
 Preparation:
