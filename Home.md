@@ -10,6 +10,10 @@ This page tracks the Steps for various breakfast items
 * [[Chana Dal Chutney]] - Kalla Parp Chutney
 * [[Tomato Chutney]]
 * [[Dhania (Coriander) or Pudina (Mint) Chutney]]
+* [[Masala Wada]]
+* [[Medu Wada]]
+
+
 
 ## Dinner
 
