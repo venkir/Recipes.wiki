@@ -21,3 +21,4 @@ This page tracks the Steps for various breakfast items
 This page tracks the Steps for various Dinner items
 
 * [[Nadia's Biryani]]
+* [[Bhindi Puli Curry - Thick spicy gravy]]
