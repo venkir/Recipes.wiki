@@ -23,5 +23,5 @@ Process:
      * Fry it for another 2-3 minutes and add the crab
      * Add some turmeric and salt and keep frying
      * Close the lid in slow flame for about 10 minutes
-     * If you see, fry with lid open until all water evaporates
+     * If you see any water remaining, fry with lid open until all water evaporates
 
