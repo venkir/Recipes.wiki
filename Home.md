@@ -24,3 +24,4 @@ This page tracks the Steps for various Dinner items
 * [[Bhindi Puli Curry - Thick spicy gravy]]
 * [[Crab Dry Curry]]
 * [[Green paste Pompret fry]]
+* [[Fish Curry]]
