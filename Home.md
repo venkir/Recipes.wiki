@@ -25,3 +25,4 @@ This page tracks the Steps for various Dinner items
 * [[Crab Dry Curry]]
 * [[Green paste Pompret fry]]
 * [[Fish Curry]]
+* [[Pepper Chicken]]
