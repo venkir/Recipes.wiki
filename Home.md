@@ -33,7 +33,7 @@ This page tracks the Steps for various Dinner items
 An entire Italian menu
 
 * [[Antipasti - Crostini (Mushroom & Parsley,tomoto & garlic) & bruschetta]]
-* [[Bhindi Puli Curry - Thick spicy gravy]]
+* [[Tomato and garlic crostini]]
 * [[Crab Dry Curry]]
 * [[Green paste Pompret fry]]
 * [[Fish Curry]]
