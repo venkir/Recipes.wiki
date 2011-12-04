@@ -36,6 +36,6 @@ An entire Italian menu
 * [[Tomato and garlic crostini]]
 * [[Contorno - Insalata Caprese]]
 * [[Secondo-Grilled Lamb with rosemary and lemon]]
-* [[Fish Curry]]
+* [[Whole Roasted Spatchcock with sundried tomato & Oregano]]
 * [[Pepper Chicken]]
 * [[Prawns Pulao]]
