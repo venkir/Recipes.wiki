@@ -35,7 +35,7 @@ An entire Italian menu
 * [[Antipasti - Crostini (Mushroom & Parsley,tomoto & garlic) & bruschetta]]
 * [[Tomato and garlic crostini]]
 * [[Contorno - Insalata Caprese]]
-* [[Green paste Pompret fry]]
+* [[Secondo-Grilled Lamb with rosemary and lemon]]
 * [[Fish Curry]]
 * [[Pepper Chicken]]
 * [[Prawns Pulao]]
