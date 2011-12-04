@@ -27,3 +27,15 @@ This page tracks the Steps for various Dinner items
 * [[Fish Curry]]
 * [[Pepper Chicken]]
 * [[Prawns Pulao]]
+
+## Italian Dinner
+
+An entire Italian menu
+
+* [[Antipasti - Crostini (Mushroom & Parsley,tomoto & garlic) & bruschetta]]
+* [[Bhindi Puli Curry - Thick spicy gravy]]
+* [[Crab Dry Curry]]
+* [[Green paste Pompret fry]]
+* [[Fish Curry]]
+* [[Pepper Chicken]]
+* [[Prawns Pulao]]
