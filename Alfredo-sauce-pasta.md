@@ -9,6 +9,7 @@ Ingredients:
 7. Boil (or steam) broccoli, green peas, baby corn and keep aside
 
 Process:
+
 1. Heat a saucepan and add a few drop of olive oil, add 2-3 spoons of alfredo sauce
 2. Add salt, paprika, above steamed vegetables, and sprinkle some finely cut oregano
 3. Keep sauteing until it is mixed well, pour into a plate and serve with some parsley sprinkled on top
