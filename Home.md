@@ -27,6 +27,7 @@ This page tracks the Steps for various Dinner items
 * [[Fish Curry]]
 * [[Pepper Chicken]]
 * [[Prawns Pulao]]
+* [[Cawliflower Capsicum Sabji]]
 
 ## Italian Dinner
 
