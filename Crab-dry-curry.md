@@ -25,3 +25,11 @@ Process:
      * Close the lid in slow flame for about 10 minutes
      * If you see any water remaining, fry with lid open until all water evaporates
 
+My first attempt and localization:
+
+     * Get two crabs live from Manilla market, have them "remove shell cut into 4 pieces"
+     * clean throughly and remove all sticky brown, yellow and black stuff
+     * Add turmeric and salt and mix throughly and then wash, removes smell
+     * Use three medium (mexican) green chillies
+     * Coconut - use 1/4th of a medium sized coconut, remove pieces and throw into the grinder
+     * Used One large onion and one large tomato
