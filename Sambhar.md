@@ -20,6 +20,6 @@ Preparation:
 4. Wait 3 minutes, add onions, let it fry for 5 minutes, then add tomatoes and curry leaves.
 5. Add any vegetable pieces, Bhindi, mulangi, drumsticks, simla mirchi and fry around for 5 minutes.
 6. Add the Dal from the cooker (add water accordingly)
-7. Add tamarind (imli) water and ONE spoon (powder should be flat on the spoon) of Sambhar powder.
+7. Add VERY LITTLE tamarind (imli) water (in US the concentrated tamarind paste is very strong, 1/4 spoon is more than enuf) and ONE spoon (powder should be flat on the spoon) of Sambhar powder.
 8. One small pitch of sugar (very small) for that special taste.
 9. Let it boil for 10 minutes and garnish with coriander leaves before serving
