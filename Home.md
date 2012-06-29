@@ -45,3 +45,7 @@ An entire Italian menu
 * [[Pizza]]
 * [[Alfredo Sauce Pasta]]
 * [[Marinara Sauce Pasta]]
+
+## Chinese Dinner
+
+* [[Shrimp & Chicken Low Mein]]
