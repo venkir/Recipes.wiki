@@ -23,9 +23,9 @@ or
 
 Tandoori Chicken Marinade:
  * Remove the skin on the chicken, rinse them gently under water and pat dry them.
- * Using a knife make slightly 3 or 4 deep diagonal slits on the chicken pieces. If you are using large pieces like the whole chicken leg you need to make more slits that are deeper.
+ * Using a knife make slightly 3 or 4 deep diagonal slits on the chicken pieces (Ask Halal meat shop to do it). If you are using large pieces like the whole chicken leg you need to make more slits that are deeper.
  * In a large bowl, mix lemon juice ,salt, chilly powder and just apply the paste on the chicken pieces. Set the chicken pieces aside for for 20-30 minutes.
- * In another large bowl, mix yogurt, ginger-garlic paste, cumin powder, coriander powder, black salt, chat masala, turmeric powder, black pepper powder, food color and salt.
+ * In another large bowl, mix yogurt, ginger-garlic paste, cumin powder, coriander powder, black salt, turmeric powder, black pepper powder, food color and salt.
  * Now taste this mixture and adjust the salt or other spices to your taste needs.
  * Add the chicken pieces into the bowl and mix well such that all the chicken pieces are evenly coated with the yogurt marinade. 
  * Ensure to rub in the marinade well into the slits that you made on the chicken pieces.
@@ -42,4 +42,5 @@ Tandoori Chicken Cooking method:
  * You can do it 2 ways: 
      *  - The first and the easiest method is to use a instant meat thermometer. Insert the thermometer up to an inch or so into the thickest meatier part of the chicken piece and wait for a few seconds. If the final temperature is around 165 to 170 degree Fahrenheit then the chicken if fully cooked. If not allow the chicken to roast for a few more minutes. 
      * - The 2nd method is to just insert a fork into the chicken. It should go in with ease all the way to the bone and if you move the fork sideways the meat on the chicken piece should start easily separating.
- * Take the chicken out of the oven and allow it to settle for a few minutes. Garnish with sliced onions, lemon wedges and serve hot.
+ * Take the chicken out of the oven and allow it to settle for a few minutes. 
+ * You can cook this prior to the guest arriving and then just before serving, heat the griddle and when very hot, put the chicken and put a layer of onions and lemons on top to Garnish and serve sizzling hot.
