@@ -53,3 +53,7 @@ An entire Italian menu
 ## Chinese Dinner
 
 * [[Shrimp & Chicken Low Mein]]
+
+## Tandoori Appetizers
+
+* [[Chicken tandoori]]
