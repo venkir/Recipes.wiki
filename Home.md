@@ -57,3 +57,4 @@ An entire Italian menu
 ## Tandoori Appetizers
 
 * [[Chicken tandoori]]
+* [[Chicken Seekh Kabab]]
