@@ -18,7 +18,7 @@ This page tracks the Steps for various breakfast items
 
 This page tracks the Steps for various Appetizers for a party items
 
-* [[Tandoori Chicken - Bharati's Receipe]]
+* [[Tandoori Chicken]]
 * [[Chicken Tandoori -vahrehvah.com]]
 * [[Chicken Seekh Kabab]]
 
