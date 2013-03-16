@@ -18,7 +18,9 @@ This page tracks the Steps for various breakfast items
 
 This page tracks the Steps for various Appetizers for a party items
 
-* [[Tandoori Chicken]]
+* [[Tandoori Chicken - Bharati's Receipe]]
+* [[Chicken Tandoori -vahrehvah.com]]
+* [[Chicken Seekh Kabab]]
 
 ## Dinner
 
@@ -54,7 +56,3 @@ An entire Italian menu
 
 * [[Shrimp & Chicken Low Mein]]
 
-## Tandoori Appetizers
-
-* [[Chicken tandoori]]
-* [[Chicken Seekh Kabab]]
