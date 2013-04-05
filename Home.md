@@ -39,6 +39,7 @@ This page tracks the Steps for various Dinner items
 * [[Murg Pulao - Shams's MIL]]
 * [[Hyderabadi Dum Biryani - YouTube]]
 * [[Andhra Chicken Curry - Non coconut style]]
+* [[Andhra Chicken Fry - Spicy]]
 
 ## Italian Dinner
 
