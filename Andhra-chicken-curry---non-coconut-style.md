@@ -1,21 +1,21 @@
 Ingredients: 
-For marination : 
-1.Boneless chicken       - 500 gm 
-2.Red onion                  - 1/2 
-3.Ginger garlic paste      - 1 tsp
-4.Chilli pwdr                  - 1 tsp 
-5.Kashmiri chilli pwdr     - 1/2 tsp 
-6.Turmeric pwdr             - 1/4 tsp 
-7.Garam masala pwdr     - 1/4 tsp (optional)
-8.Lemon juice                 - 1 tbsp 
+* For marination : 
+  * Boneless chicken       - 500 gm 
+  * Red onion                  - 1/2 
+  * Ginger garlic paste      - 1 tsp
+  * Chilli pwdr                  - 1 tsp 
+  * Kashmiri chilli pwdr     - 1/2 tsp 
+  * Turmeric pwdr             - 1/4 tsp 
+  * Garam masala pwdr     - 1/4 tsp (optional)
+  * Lemon juice                 - 1 tbsp 
 
-For frying:
-1.Red onion                  - 1 
-2.Green chillies              - 5
-3.Curry leaves                - a handfull
-4.Mustard seeds             - 1/2 tsp 
-5.Urad dal                      - 1/2 tsp 
-6.Oil                               -  1/4 cup       
+* For frying:
+  * Red onion                  - 1 
+  * Green chillies              - 5
+  * Curry leaves                - a handfull
+  * Mustard seeds             - 1/2 tsp 
+  * Urad dal                      - 1/2 tsp 
+  * Oil                               -  1/4 cup       
 
 Method:
 Marination:
