@@ -1,48 +1,42 @@
-Ingredients: 
-* For marination : 
-  * Boneless chicken       - 500 gm 
-  * Red onion                  - 1/2 
-  * Ginger garlic paste      - 1 tsp
-  * Chilli pwdr                  - 1 tsp 
-  * Kashmiri chilli pwdr     - 1/2 tsp 
-  * Turmeric pwdr             - 1/4 tsp 
-  * Garam masala pwdr     - 1/4 tsp (optional)
-  * Lemon juice                 - 1 tbsp 
+Ingredients:
+For Marinating chicken:
+  * Chicken                 -            1 pound
+  * Curd                       -            2 tbsp
+  * Sambar (chilli) pwdr -         2 tsp
+  * Turmeric pwdr         -          a pinch
+  * Salt                           -           1/4 tsp
 
-* For frying:
-  * Red onion                  - 1 
-  * Green chillies              - 5
-  * Curry leaves                - a handfull
-  * Mustard seeds             - 1/2 tsp 
-  * Urad dal                      - 1/2 tsp 
-  * Oil                               -  1/4 cup       
+For Roasting and grinding:
+  * Cinnamon          -           1 inch
+  * Cloves                -           3
+  * Curry leaves        -          10 leaves
+
+For grinding:
+  * Cashews     - 6 to 7 (broken)
+  * Warm milk - 3 tbsp
+
+For the curry:
+  * Onion                     -            2 big
+  * Tomato                   -            1
+  * Ginger garlic paste -             1 tsp
+  * Coriander pwdr      -             1 tbsp
+  * Cumin pwdr            -             1 tsp
+  * Pepper pwdr            -              1 tbsp
+  * Salt                           -               to taste
+  * Cilantro                     -              for garnishing
+  * Oil                             -              3 tbsp
+  * Fennel seeds            -              1 tsp
+  * Curry leaves             -              few
 
 Method:
-Marination:
-* Wash and cut the boneless chicken .
-* Grind the onion well.
-* Take a mixing bowl, add chicken,grinded onion,chilli pwdr,kashmiri chilli pwdr,turmeric pwdr,ginger garlic paste and lemon juice.
-* Mix well and cover it.
-* Leave the marination for an hour.
+* Wash the chicken for 4 times and finally rub it with turmeric pwdr and wash it again.This removes the raw smell of the chicken.Marinate  chicken, with the marination ingredients for half an hour.
+* Soak the broken cashews in warm milk for about half an hour and grind it into a fine paste.Dry roast the cinnamon,cloves separately,without burning it and roast the  curry leaves separately.Once they are cooled,grind it into a fine pwdr.
+* Take a pan ,add oil,splutter with fennel seeds and few curry leaves.Add the sliced onions and saute till it becomes pink.Now throw in the chopped tomato and sprinkle some salt.When the tomatoes are mashed,add the ginger garlic paste and saute till it looses the raw smell.
+* Now dump in the marinated chicken, and saute till it is cooked 80%. Now add coriander pwdr,cumin pwdr,pepper pwdr and give it a toss.Add enough water to the curry and bring it to boil.Now add the grinded masala pwdr ( Cinnamon,clove & Curry leaves) .Close the curry with a lid and cook.
+* When the curry is cooked well,add the cashew - milk paste.Turn the stove to low and cover the curry with the lid.Cook for more 10 minutes or untill the chicken is tender.Garnish with cilantro and serve with roti,naan,parotta or rice.
 
-Cooking the chicken:
-* Take a pan ,add the marinated chicken and cook with 1/2 cup water.
-* Cover and cook the chicken untill tender.
-* Retain little cooked water from the chicken.
-
-Frying:
-* Slice  red onion,chop the green chillies.
-* Take a pan, add oil .Temper with mustard seeds ,urad dal and curry leaves.
-* Fry the sliced onion ,green chillies till translucent.
-* Add the remaining water from cooked chicken.Let the water gets mixed well with onion.
-* Keep the stove on medium.
-* Now add cooked chicken and fry till the moisture is evoparated.
-* Fry the chicken till it gives out oil.
-* Garnish with cilantro ,serve with rice ,dal or rasam.
-
-
-Note:
-* Dont over cook the chicken,then it might be hard.
-* If you want this dish to be medium spicy,then reduce the green chillies according to your taste.
-* Since we are frying the chicken in medium high,there are chances of the chicken to get black.So keep stirring in between.
-* While cooking the chicken,add less water.Because there are chances for the chicken to get hard,while evaporating the excess water.
+Notes:
+* While roasting the cinnamon and cloves,take care not to blacken it.It may make the curry bitter.
+* Keeping the curry in dhum for 10 to 15 minutes ,makes the curry flavourfull ,so dont forget to keep in dhum.
+* Chicken will be tender & juicy,since we are marinating it.
+* To make it healthier,we can also skip adding cashews.Other variations are we can also use coconut.
