@@ -21,6 +21,7 @@ This page tracks the Steps for various Appetizers for a party items
 * [[Tandoori Chicken - Bharati's Kitchen]]
 * [[Chicken Tandoori -vahrehvah.com]]
 * [[Chicken Seekh Kabab]]
+* [[Beef Burger]]
 
 ## Dinner
 
@@ -58,4 +59,3 @@ An entire Italian menu
 ## Chinese Dinner
 
 * [[Shrimp & Chicken Low Mein]]
-
