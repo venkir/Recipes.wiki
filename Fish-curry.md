@@ -1,6 +1,6 @@
 Ingredients:
 
-     * Tamarind pulp lemon size - if paste use half tea spoon
+     * Tamarind pulp lemon size - if paste use half tea spoon (TAKE CARE NOT TO USE TOOOO MUCH, MAKES IT Too tangy)
      * Mix it with water
      * Add haldi, 1 spoon red chilli powder,  
      * Add 2 spoons of dhania powder, salt, half onion cut into small pieces
