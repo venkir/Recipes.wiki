@@ -1,6 +1,3 @@
-
-Dum Pukht Biryani
-
 Ingredients
 - 1 kg Mutton
 - 500 gm Basmati rice
