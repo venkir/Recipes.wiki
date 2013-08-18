@@ -21,7 +21,7 @@ Method:
 2. When hot, put dry Tej Patta after about 20 seconds add all the onions
 3. Fry on medium to low heat until the onions are cooked and become translucent
 4. Add the ginger, garlic, tomatoes, chopped coriander leaves, mint leaves and curd
-5. Mix them thoroughly and after a min or so, add the dry home made masala and salt to taste. Mix again in the cooker thoroughly.
+5. Mix them thoroughly and then add the mutton pieces, after a min or so of mixing, add the dry home made masala and salt to taste. Mix again in the cooker thoroughly.
 6. Add a thin layer of the Shaan masala all over to get the color and some of its taste.
 7. Mix again, add half a cup of water, mix and then close the cooker with its whistle.
 8. On low-medium flame, cook until you get two whistles and then immediately let the cooker off the flame to cool down.
