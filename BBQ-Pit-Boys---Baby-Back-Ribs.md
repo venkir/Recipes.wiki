@@ -60,12 +60,6 @@ SERVING
 9. Cut into slices and serve hot.
 
 THINGS YOU WILL NEED
-
 Paper Towel and Old Hickory Knife - to remove membrane
 2 Gallon Plastic bag
 Hickory wood for smoking
-
-
-Use of this website constitutes acceptance of our Terms of Service 
-Designated videos, trademarks and brands are the property of their respective owners. 
-2007-2016 BBQ Pit Boys® all rights reserved
