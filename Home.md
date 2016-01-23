@@ -23,6 +23,7 @@ This page tracks the Steps for various Appetizers for a party items
 * [[Chicken Seekh Kabab]]
 * [[Beef Burger]]
 * [[Galouti Kabab]]
+* [[BBQ Pit Boys - Baby Back Ribs]]
 
 ## Dinner
 
