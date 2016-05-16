@@ -21,7 +21,7 @@ Process:
      * Add the wet paste and in slow flame fry it for 5-10 minutes
      * Add cut tomatoes about 3 small ones
      * Fry it for another 2-3 minutes and add the crab
-     * Add some turmeric and salt and keep frying
+     * Add some turmeric and salt and keep frying - **PUT LESS SALT, CRAB IS ALREADY SALTY**
      * Close the lid in slow flame for about 10 minutes
      * If you see any water remaining, fry with lid open until all water evaporates
 
