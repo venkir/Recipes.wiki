@@ -40,6 +40,7 @@ This page tracks the Steps for various Dinner items
 * [[Palak Paneer]]
 * [[Andhra Chicken Curry - Non coconut style]]
 * [[Andhra Chicken Fry - Spicy]]
+* [[Andhra Chicken LIVER Fry - Spicy]]
 
 ##Biryani
 * [[Murg Pulao - Shams's MIL]]
