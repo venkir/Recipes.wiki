@@ -1,5 +1,10 @@
 Welcome to the Recipes wiki!
 
+## Renu Verma's Veg Dishes
+
+* Green Healthy Smoothie
+* Veg Salad
+
 ## Breakfast
 
 This page tracks the Steps for various breakfast items
