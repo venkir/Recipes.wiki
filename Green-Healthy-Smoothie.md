@@ -1,6 +1,3 @@
-Healthy Green Smoothie :
-
-
 INGREDIENTS : I would be including all those items which I use in making a green smoothie... However, you can either delete or add new items, based on your creativity or taste ...
 
 
