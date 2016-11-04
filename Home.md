@@ -3,7 +3,7 @@ Welcome to the Recipes wiki!
 ## Renu Verma's Veg Dishes
 
 * [[Green Healthy Smoothie]]
-* [[Veg Salad]]
+* [[Chick pea or multi-beans salad]]
 
 ## Breakfast
 
