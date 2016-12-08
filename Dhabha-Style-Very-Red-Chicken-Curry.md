@@ -1,6 +1,6 @@
 Ingredients:
 
-1. Dry stuff
+1.Dry stuff
 * Tej Patta
 * Laung
 * Green small elaichi
@@ -13,11 +13,11 @@ Ingredients:
 * Kashmiri Red Chilli Powder (Very Imp - Without this very red color this will NOT turn out good). Two tablespoons mixed in water into a paste
 * Cooking oil as desired
 
-3. Green Stuff
+3.Green Stuff
 * Coriander leaves cut small for garnish
 * Green Chilles
 
-4. Masala
+4.Masala
 * Salt
 * Turmeric
 * Dhania Powder
