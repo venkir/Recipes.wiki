@@ -1,3 +1,25 @@
+Ingredients:
+2 large Potatoes (about 2 cups), scrubbed, peeled and cut into ½ inch cubes
+1 medium Cauliflower (about 3-4 cups), cut into medium sized florets
+1 large Onion, finely chopped
+1 tsp Ginger-Garlic Paste
+2-3 Green Chillies, roughly chopped (Adjust acc to taste)
+2-3 tbsp Coriander Leaves, finely chopped
+Freshly squeezed Lime/Lemon Juice to taste
+Salt to taste
+
+For Tadka/Tempering:
+1½-2 tbsp Oil
+1 tsp Jeera/Cumin Seeds
+A pinch of Hing/Asafoetida (Optional)
+
+Spices Used:
+½ tsp Haldi/Turmeric Powder
+¾ tsp Red Chilli Powder (Adjust acc to taste)
+½ tbsp Dhania/Coriander Powder
+½ tsp Garam Masala (Adjust acc to taste)
+½ tsp Kitchen King Masala (Optional)
+½ tbsp Kasuri Methi/Dried Fenugreek Leaves (Optional but recommended)
 Method:
 * Heat oil in a pan and add cumin seeds and hing. When cumin seeds crackle and change colour, about 30 seconds, add finely chopped onions.
 * Sauté the onions till they turn translucent and then add ginger-garlic paste, green chillies and crushed kasuri methi leaves. Give it a good stir till the raw smell of ginger-garlic paste disappears, about 1 minute.
