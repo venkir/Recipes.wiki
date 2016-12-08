@@ -42,6 +42,7 @@ This page tracks the Steps for various Dinner items
 * [[Pepper Chicken]]
 * [[Prawns Pulao]]
 * [[Cawliflower Capsicum Sabji]]
+* [[Punjabi Aloo Gobi - Dry]]
 * [[Palak Paneer]]
 * [[Andhra Chicken Curry - Non coconut style]]
 * [[Andhra Chicken Fry - Spicy]]
