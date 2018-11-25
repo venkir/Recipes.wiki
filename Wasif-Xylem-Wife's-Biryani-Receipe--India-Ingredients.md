@@ -1,12 +1,14 @@
-Ingredient
+Wet Ingredients
 
-•	Rice : 1KG  (Dawat Biryani/India Gate Classic basmati rice)
-•	Chicken : 1.25 KG
-•	Onion : 12 pieces medium size
-•	Tomato’s : 6 Pieces medium size
-•	Garlic : 2 pieces
-•	Ginger : 3 inches Piece
-•	Curd : 150 Gram
+*	Rice : 1KG  (Dawat Biryani/India Gate Classic basmati rice)
+*	Chicken : 1.25 KG
+*	Onion : 12 pieces medium size
+*	Tomato’s : 6 Pieces medium size
+*	Garlic : 2 pieces
+*	Ginger : 3 inches Piece
+*	Curd : 150 Gram
+
+Dry Ingredients
 
 1.	Shahzeera : 2 Tsp
 2.	Cumin : 3 Tsp
