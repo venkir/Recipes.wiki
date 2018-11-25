@@ -9,19 +9,20 @@ Wet Ingredients:
 *	Curd : 150 Gram
 
 Dry Ingredients:
+Tsp = Tea spoon - Use the small one in the Masala Box
 
 1.	Shahzeera : 2 Tsp
 2.	Cumin : 3 Tsp
 3.	Fennel : 3 Tsp
-4.	Cloves : 5 Pices
-5.	Green Cardamom : 5 Pices
-6.	Black Cardamom : 2 Pices
+4.	Cloves : 5 Pieces
+5.	Green Cardamom : 5 Pieces
+6.	Black Cardamom : 2 Pieces
 7.	Black pepper : 1 Tsp
 8.	Mace : 1 Floret
 9.	Nutmeg : ¼  part (from full piece)
-10.	Red Chilies powder : 1 TBSP
-11.	Coriander powder : 1 TBSP
-12.	Turmeric : 2 TSP
+10.	Red Chilies powder : 1 TBSP (Table Spoon)
+11.	Coriander powder : 1 TBSP (Table Spoon)
+12.	Turmeric : 2 TSP (Table Spoon)
  
 Cooking Method :
 
