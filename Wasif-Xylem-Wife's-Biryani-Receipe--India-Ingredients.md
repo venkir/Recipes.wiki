@@ -7,8 +7,8 @@ Wet Ingredients:
 *	Garlic : 2 pieces
 *	Ginger : 3 inches Piece
 *	Curd : 150 Gram
-*       Saffron One (1) packet + Yellow food color
-*       Rose water
+*	Saffron One (1) packet + Yellow food color
+*	Rose water
 
 Dry Ingredients: (I have halved every thing from the original receipe so that half I can add Shan Biryani Masala)
 Tsp = Tea spoon - Use the small one in the Masala Box
