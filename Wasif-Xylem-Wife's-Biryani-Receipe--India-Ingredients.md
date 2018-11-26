@@ -1,7 +1,7 @@
 Wet Ingredients:
 
-*	Rice : 1KG  (Dawat Biryani/India Gate Classic basmati rice)
-*	Chicken : 1.25 KG
+*	Rice : 0.75KG  (Dawat Biryani/India Gate Classic basmati rice)
+*	Chicken : 2 KG
 *	Onion : 12 pieces medium size
 *	Tomato’s : 6 Pieces medium size
 *	Garlic : 2 pieces
@@ -11,27 +11,29 @@ Wet Ingredients:
 Dry Ingredients:
 Tsp = Tea spoon - Use the small one in the Masala Box
 
-1.	Shahzeera : 2 Tsp
-2.	Cumin : 3 Tsp
-3.	Fennel : 3 Tsp
-4.	Cloves : 5 Pieces
-5.	Green Cardamom : 5 Pieces
-6.	Black Cardamom : 2 Pieces
+1.	Shahzeera : 1 Tsp
+2.	Cumin : 1.5 Tsp
+3.	Fennel : 1.5 Tsp
+4.	Cloves : 3 Pieces
+5.	Green Cardamom : 3 Pieces
+6.	Black Cardamom : 1 Pieces
 7.	Black pepper : 1 Tsp
 8.	Mace : 1 Floret
 9.	Nutmeg : ¼  part (from full piece)
 10.	Red Chilies powder : 1 TBSP (Table Spoon)
 11.	Coriander powder : 1 TBSP (Table Spoon)
-12.	Turmeric : 2 TSP (Table Spoon)
+12.	Turmeric : 1 TSP (Table Spoon)
+
+Dry Grind these in the small dry mixi and use same amount of Shan mutton Biryani Masala (for the tsate and smell)
  
 Cooking Method :
 
-Chicken Preparation : 
+Chicken/Mutton Preparation : 
 
 *	2 Onion , 2 tomatoes , ginger garlic and from 1 to 12 ingredient grind together and make a fine paste. 
 *	Chop 6-7 onions. 
 *	Take vessel and pour 3 TBSP oil. Add one bay leaf and 1 inch cinnamon and also add chop onions, fry them till light golden color appears. 
-*	Put the grinded paste and add half cup of water, add salt as per taste.
+*	Put the ground paste and add half cup of water, add salt as per taste.
 *	Cook on low flame for 15-20 min.
 *	Add chicken pieces and cook 10-15 min on medium flame.
 *	Chop 1 tomatoes, beat the curd so that no lumps should be there, mix together.  
@@ -39,7 +41,7 @@ Chicken Preparation :
 
 Rice Preparation :
 
-*	Take a big tope and add 2-3 TBSP oil, add 5-6 chop onion, fry them till golden brown color appears. 
+*	Take a big tope and add 2-3 TBSP oil, add 5-6 chop onion, fry them till golden brown color appears. (THIS IS VERY IMPORTANT TO ADD)
 *	Take onion out from the oil and spread in a big thali.
 *	In the oil, add some more oil if required. Add star anise 4 pieces, 6 pieces green cardamom, 6 pieces cloves, 3 TSP shahzeera , 2 pieces bay leaf, 2 inch cinnamon, fry them and add soaked rice, fry them 2-3 min and add water as required, let it boil and then cooked on medium flame.
 *	Rice should be cooked 70-80%.
