@@ -7,8 +7,10 @@ Wet Ingredients:
 *	Garlic : 2 pieces
 *	Ginger : 3 inches Piece
 *	Curd : 150 Gram
+*       Saffron One (1) packet + Yellow food color
+*       Rose water
 
-Dry Ingredients:
+Dry Ingredients: (I have halved every thing from the original receipe so that half I can add Shan Biryani Masala)
 Tsp = Tea spoon - Use the small one in the Masala Box
 
 1.	Shahzeera : 1 Tsp
@@ -52,6 +54,7 @@ Layering :
 *	In the same tope spread one layer of chicken and then one layer of rice, few green chilies slices, few fry tomatoes and fry onion. Repeat this in three layers. Top most layer should rice.
 *	Pour 2-3 places milk and saffron, add food color.
 *	Put all over the walls of tope 3-4 TSP desi ghee and spread some fried cashews on it.
+*       Add Rose Water for the aroma
 *	Take any flat Iron tava and put the tope on it.
 *	Cook on minimum flame for 45 min to 1hr with the tightly closed lid.
 *	After cooking open lid and mix slightly. 
