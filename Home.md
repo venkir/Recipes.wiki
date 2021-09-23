@@ -57,7 +57,7 @@ This page tracks the Steps for various Dinner items
 * [[Kachhe Gosht Ki Biryani - TOI]]
 * [[Venki's Biryani - San Jose Ingredients]]
 * [[Wasif-Xylem-Wife's Biryani Receipe -India Ingredients]]
-* [[Jeetandra Cook's Mutton Biryani -India Ingredients]]
+* [[Venki's Mutton Biryani -India Ingredients]]
 
 ## Italian Dinner
 
