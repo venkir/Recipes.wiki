@@ -18,7 +18,7 @@
    * Add all of this to the water and bring it to a boil 
    * Squeeze ½ a lemon and wait for it to boil, once it starts boiling, let it simmer.
 
-4. In a large non-stick pan, 
+4. In a large non-stick tava, 
    * add about 7 large spoons of oil, After it is hot add
    * 1 bay leaf
    * 2 green split green elaichi
@@ -28,7 +28,7 @@
    * 4 small cinnamon stick
    * 1 small spoon of Shahi jeera
    * Add to the oil and within 30 seconds, add six (6) medium onions, length-wise and add to the non-stick and start frying them.
-   * Keep frying until it is red LITERALLY 30 minutes. 
+   * Keep frying until it is red LITERALLY 30 minutes.  (**VERY IMP FOR TASTE**)
    * Keep some onions aside for adding to rice on top for flavor
    * After 25+ odd minutes when onions are red in color, Add 2 large spoons of ginger-garlic paste and keep stirring
    * Add 5 small tomatoes cut length wise
