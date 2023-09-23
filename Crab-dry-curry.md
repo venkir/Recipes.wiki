@@ -9,6 +9,7 @@ Ingredients to grind:
      * ginger garlic paste - 2 spoons
      * 2-3 medium green chillis
      * small bunch of fresh coriander leaves
+     * Same amount of mint leaves
      * 1 small spoon of saunf
      * Coconut pieces 2 sq, inches
      * Grind all of this in a wet grinder with very little water, grind to a paste
