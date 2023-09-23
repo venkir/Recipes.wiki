@@ -12,7 +12,8 @@ This page tracks the Steps for various breakfast items
 * [[Idli & Dosa Batter]]
 * [[Sambhar]]
 * [[Cocunut Chutney]]
-* [[Chana Dal Chutney]] - Kalla Parp Chutney
+* [[Chana Dal Chutney]] - Kala Patti Receipe
+* [[Chana Dal Chutney]] - Mom's Receipe
 * [[Tomato Chutney]]
 * [[Dhania (Coriander) or Pudina (Mint) Chutney]]
 * [[Masala Wada]]
