@@ -11,13 +11,13 @@ Ingredients:
 
 Process:
 
-    * In a ordinary vessel with lid (non-stick) thick bottom, add oil and heat 
-    * Add cloves and cinnamon, bay leaves and then fry the onions
-    * Fry the onions till they are golden brown
+    * In an ordinary vessel with a lid (non-stick) and thick bottom, add oil and heat 
+    * Add cloves, green elaichi (2 in number) and cinnamon, bay leaves, and then fry for a minute in hot oil
+    * Add the onions and fry till they are golden brown
     * Add prawns and fry for 2-3 minutes
-    * Add tomatoes, turmeric, salt and then add rice and mix and fry 
-    * Add two or three spoons of curd
-    * Add water as per 1:2 ratio of ration, but half glass less than that as curd and tomatoes will give out water
-    * High flame till one boil
-    * then slow flame until rice cooks
+    * Add tomatoes, turmeric, and salt mix and then add rice and mix and fry 
+    * Add two or three spoons of curd and mix
+    * Add water as per 1:2 ratio of rice, but half a glass less, as curd and tomatoes will give out water. Mix thoroughly.
+    * In high flame, wait until one boil shows up
+    * Close the lid, then slow flame until rice cooks - for 20 minutes
     * Add coriander leaves for garnish and serve with raitha
