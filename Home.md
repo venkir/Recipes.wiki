@@ -35,7 +35,7 @@ This page tracks the Steps for various Appetizers for a party items
 
 This page tracks the Steps for various Dinner items
 
-* [[Bhindi Puli Curry - Thick spicy gravy]]
+* [[Bhindi Kara Korumb Curry - Thick spicy gravy]]
 * [[Crab Dry Curry]]
 * [[Garlic Green beans and brocoli with chicken]]
 * [[Green paste Pompret fry]]
