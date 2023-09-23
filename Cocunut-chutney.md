@@ -6,6 +6,7 @@ Ingredients for Coconut Chutney:
   * 2 tbsp roasted chana dal (bhuna chana)
   * 1 green chili
   * 1/2 inch ginger
+  * small piece of tamarind
   * salt
 
 * (B) For the tempering:
@@ -20,7 +21,7 @@ Ingredients for Coconut Chutney:
 
 Method to make the Coconut Chutney Recipe:
 
-* Grind together all the ingredients mentioned in (A) with little water to a smooth consistency.
-* Heat oil in a small pan. Add the mustard seeds. When they splutter, add the cumin seeds and urad dal. Fry till the urad dal till it becomes brown.
-* Then add the curry leaves, red chili and asafoetida. 
+* Grind together all the ingredients mentioned in (A) with a little (keep adding) water to a smooth consistency.
+* Heat oil in a small pan. Add the mustard seeds. When they splutter, add urad dal. Fry the urad dal till it becomes brown.
+* Then add the curry leaves, red chili, and asafoetida. 
 * Fry for a minute. Immediately pour the tempering on the coconut chutney.
