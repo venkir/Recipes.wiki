@@ -23,18 +23,17 @@ Ingredients:
 * Dhania Powder
 
 Method:
-* In a non stick pan, heat oil.
-* Once it is hot, put all the dry spices - tej patta, laung, cinnamon sticks and green elaichi. Let it sputter.
-* Add onion paste and stir fry for a min or two
-* Next add the ginger garlic paste and fry for a 2-3 min until the smell of garlic comes through.
-* Next add the tomato paste and fry and close lid for 5 minutes.
-* Add chicken pieces and in high flame, stir fry
-* Keep stir fry until all the water from the tomatoes leaves
-* Add dry spices - salt, dhania powder and turmeric
-* Add the red chilli powder paste and mix all throughly
-* Again fry for 2-3 minutes until the masala is stuck to the chicken
-* Add water as desired
-* Add green chillies, cover with the lid and let it cook for 10-15 minutes depending on the chicken. 
-* You will see that the oil payer will be on the top of the gravy.
+* In a non-stick pan, heat oil.
+* Once it is hot, put all the dry spices - tej patta, laung, cinnamon sticks, star anize and green elaichi. Let it sputter.
+* Add onion paste and stir fry for a minute or two
+* Next add the ginger garlic paste and fry for 2-3 min until the smell of garlic comes through.
+* Next add the tomato paste and fry and close the lid for 5 minutes. The mixture should thicken.
+* Add chicken pieces and on high flame, stir fry
+* Add dry spices - salt, dhania powder, some chili powder for spice, and turmeric
+* Add the red Kashmiri chili powder paste and mix all thoroughly. This is for color
+* Let the chicken cook in its own juices, do not add water (add only if needed).
+* After 20 minutes, the chicken will be 3/4ths done
+* Add green chilies, cover with the lid, and let it cook for 5 more minutes 
+* You will see that the oil layer will be on the top of the gravy.
 * Add LOTS of green coriander leaves as garnish and serve hot with rice, naan or roti
 
