@@ -47,7 +47,7 @@ This page tracks the Steps for various Dinner items
 * [[Palak Paneer]]
 * [[Andhra Chicken Curry - Non coconut style]]
 * [[Andhra Chicken Fry - Spicy]]
-* [[Andhra Chicken LIVER Fry - Spicy]]
+* [[Goat LIVER Fry:Mom's Recipe]]
 * [[Dhabha Style very red chicken curry]]
 
 ## Biryani
