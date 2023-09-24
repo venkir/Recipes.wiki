@@ -44,7 +44,6 @@ This page tracks the Steps for various Dinner items
 * [[Prawns Pulao]]
 * [[Cawliflower Capsicum Sabji]]
 * [[Punjabi Aloo Gobi - Dry]]
-* [[Palak Paneer]]
 * [[Andhra Chicken Curry - Non coconut style]]
 * [[Andhra Chicken Fry - Spicy]]
 * [[Goat LIVER Fry:Mom's Recipe]]
