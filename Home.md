@@ -2,7 +2,7 @@ Welcome to the Recipes wiki!
 
 ## Protein Rich, No-Carb Recipes
 
-# Breakfast
+### Breakfast
 * [[Potato Egg Veg Sandwich]]
 *
 
