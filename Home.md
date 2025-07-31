@@ -1,5 +1,12 @@
 Welcome to the Recipes wiki!
 
+## Protein Rich, No-Carb Recipes
+
+# Breakfast
+* [[Potato Egg Veg Sandwich]]
+*
+
+
 ## Renu Verma's Veg Dishes
 
 * [[Green Healthy Smoothie]]
