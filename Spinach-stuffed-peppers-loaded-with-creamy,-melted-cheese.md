@@ -10,3 +10,7 @@ Delight your taste buds with spinach-stuffed peppers loaded with creamy, melted 
 4. Bake for 10-15 minutes, keep checking to make sure it is not burnt.
 5. When the top cheese has turned brown, sprinkle some chives and coriander leaves before serving.
 
+<img width="502" height="400" alt="image" src="https://github.com/user-attachments/assets/905e5a26-1d3e-44a4-9775-034d093e8f2d" />
+<img width="346" height="347" alt="image" src="https://github.com/user-attachments/assets/6b3d9899-ef5e-42cd-852e-566a3781feeb" />
+
+
