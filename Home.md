@@ -4,7 +4,7 @@ Welcome to the Recipes wiki!
 
 ### Breakfast
 * [[Potato Egg Veg Sandwich]]
-*
+* [[Spinach stuffed peppers loaded with creamy, melted cheese]]
 
 
 ## Renu Verma's Veg Dishes
