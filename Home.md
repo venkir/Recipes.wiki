@@ -42,6 +42,8 @@ This page tracks the Steps for various Appetizers for a party items
 
 This page tracks the Steps for various Dinner items
 
+* [[Mutton Bhuna Masala]]
+* [[Chicken Pirraya; - Chettinad style]]
 * [[Bhindi Kara Korumb Curry - Thick spicy gravy]]
 * [[Crab Dry Curry]]
 * [[Garlic Green beans and brocoli with chicken]]
