@@ -44,6 +44,7 @@ This page tracks the Steps for various Dinner items
 
 * [[Mutton Bhuna Masala]]
 * [[Chicken Pirratal - Chettinad style]]
+* [[Chicken Ghee Roast - Coastal Karnataka style]]
 * [[Bhindi Kara Korumb Curry - Thick spicy gravy]]
 * [[Crab Dry Curry]]
 * [[Garlic Green beans and brocoli with chicken]]
