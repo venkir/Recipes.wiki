@@ -43,6 +43,7 @@ This page tracks the Steps for various Appetizers for a party items
 This page tracks the Steps for various Dinner items
 
 * [[Mutton Bhuna Masala]]
+* [[Chicken fry street style]]
 * [[Chicken Pirratal - Chettinad style]]
 * [[Chicken Ghee Roast - Coastal Karnataka style]]
 * [[Porracha Fish Curry - Fried Fish in a gravvy]]
