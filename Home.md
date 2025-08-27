@@ -4,6 +4,7 @@ Welcome to the Recipes wiki!
 
 ### Breakfast
 * [[Potato Egg Veg Sandwich]]
+* [[Detox Drink - Heart Beat]]
 * [[Spinach stuffed peppers loaded with creamy, melted cheese]]
 
 
