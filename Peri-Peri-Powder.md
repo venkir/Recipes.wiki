@@ -5,8 +5,9 @@
 * dried parsley
 * Add oregano, and using a pestle and mortar, grind it.
 
-Mix it along with Kashmiri red chilli
+Mix it along with 
 
+* Kashmiri red chilli
 * ginger powder
 * pepper powder
 * and pink salt
