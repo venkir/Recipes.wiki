@@ -3,7 +3,8 @@
 * Crush red chili flakes
 * add onion flakes
 * dried parsley
-* Add oregano, and using a pestle and mortar, grind it.
+* Add oregano and some sugar
+Using a pestle and mortar, grind it.
 
 Mix it along with 
 
