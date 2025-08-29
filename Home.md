@@ -1,6 +1,7 @@
 Welcome to the Recipes wiki!
 
-## Protein Rich, No-Carb Recipes
+## Spice Powders
+* [[Peri Peri Powder]]
 
 ### Breakfast
 * [[Potato Egg Veg Sandwich]]
