@@ -3,6 +3,10 @@ Welcome to the Recipes wiki!
 ## Spice Powders
 * [[Peri Peri Powder]]
 
+### High-Protein Low Carb Breakfast - By Wellness and Vitality (LinkedIn)
+## (https://www.linkedin.com/company/wellness-and-vitalitys/posts/?feedView=all)
+* [[Sweet Potato Brocolli and Grilled Chicken in Oven]]
+
 ### Breakfast
 * [[Potato Egg Veg Sandwich]]
 * [[Detox Drink - Heart Beat]]
