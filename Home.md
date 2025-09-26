@@ -53,7 +53,13 @@ This page tracks the Steps for various Appetizers for a party items
 
 ## Dinner
 
-This page tracks the Steps for various Dinner items
+This page tracks the Steps for various Dinner items.
+
+### American Dinner
+
+* [[Baked Chicken with Chimicuri seasoning]]
+
+### Indian Dinners
 
 * [[Mutton Bhuna Masala]]
 * [[Butter Chicken]]
