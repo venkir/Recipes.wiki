@@ -10,6 +10,7 @@ In a blender
 6. Spread on a flat pan with a cooking sheet
 7. Spread from. the center and spread it into a flat bread
 8. 30 minutes in the oven at 375 degrees
+9. wait for 5 minutes before you peel, let it cool down
 
 Stuffing:
 1. pecorino romano cheese
