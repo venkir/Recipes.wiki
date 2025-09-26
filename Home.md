@@ -2,6 +2,7 @@ Welcome to the Recipes wiki!
 
 ## Spice Powders
 * [[Peri Peri Powder]]
+* [[Home made high protein wrap]]
 
 ### High-Protein Low Carb Breakfast - By Wellness and Vitality (LinkedIn)
 #### (https://www.linkedin.com/company/wellness-and-vitalitys/posts/?feedView=all)
