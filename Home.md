@@ -44,6 +44,7 @@ This page tracks the Steps for various breakfast items
 This page tracks the Steps for various Appetizers for a party items
 
 * [[5 Ingredient - Chicken fritters]]
+* [[Air Fry - Chicken Tandoori]]
 * [[Tava Fry - Chicken Leg quarters]]
 * [[Air Fry - Lemon Pepper Chicken Wings]]
 * [[Air Fry - Grilled chicken with Mint sauce]]
