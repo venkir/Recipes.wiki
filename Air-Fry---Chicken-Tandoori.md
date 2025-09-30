@@ -17,6 +17,7 @@ Process:
 2. Preheat the air fryer at 400 degrees for 10 minutes.
 3. Add the chicken to a cookie sheet and bake at 350°F for 10 minutes on each side
 4. Finish off at 400 degrees for 5 minutes until charred.
+5. Remove from fryer and rest for 10 minutes.
 
 For the yogurt sauce, blend the following ingredients 
 * 1 cup plain Greek yogurt
