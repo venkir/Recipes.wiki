@@ -5,6 +5,9 @@ Welcome to the Recipes wiki!
 * [[Home made high protein wrap]]
 * [[Home made high protein bread or hamburger bun]]
 
+## Chutneys
+* [[Cilantro Yogurt Chutney]]
+
 
 ### High-Protein Low Carb Breakfast - By Wellness and Vitality (LinkedIn)
 #### (https://www.linkedin.com/company/wellness-and-vitalitys/posts/?feedView=all)
