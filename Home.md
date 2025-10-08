@@ -14,6 +14,7 @@ Welcome to the Recipes wiki!
 * [[Sweet Potato Brocolli and Grilled Chicken in Oven]]
 * [[Cast Iron - Tuna Melt]]
 * [[Breakfast Kiech]]
+* [[High Protein Salmon Wrap]]
 
 
 ### Breakfast
