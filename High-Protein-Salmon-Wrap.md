@@ -3,8 +3,8 @@
 High Protein Wrap🤤🔥
 
 * ✅ 2 servings
-* ✅ Per serving: 682 kcal, Fat 24g, Carbs 42g, Protein 83g. Comment "ROLL" and I'll send you the recipe for free to save or print.
-*  For the 📝 Wrap, In a bowl, mix the following:
+* ✅ Per serving: 682 kcal, Fat 24g, Carbs 42g, Protein 83g.
+*  For the 📝 Wrap, in a bowl, mix the following:
 
 1. 250g carrots (grated)
 2. 250g zucchini (grated)
