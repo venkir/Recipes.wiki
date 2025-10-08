@@ -21,8 +21,8 @@ For the Topping, you will need:
 
 Preparation: 👨‍🍳
 
-1. For the wrap dough, combine all ingredients in a bowl and mix. 
-2. Season if desired. Spread the mixture evenly on a baking sheet lined with parchment paper and bake at 200°C for 30 minutes. 
+1. For the wrap dough, combine all ingredients in a bowl and mix. Season if desired. 
+2. Spread the mixture evenly on a baking sheet lined with parchment paper and bake at 200°C for 30 minutes. 
 3. Carefully loosen the wrap dough, 
 4. Spread with cream cheese, add arugula, onions, tomatoes, and salmon, 
 5. Roll up, cut in half, and enjoy.
