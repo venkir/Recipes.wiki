@@ -6,7 +6,8 @@ Thanks to the upgraded creamy sauce.
 Macros per serving (5 total)
 
 Ingredients (makes for 5)
-Honet BBQ chicken:
+
+Honey BBQ chicken:
 - 1 kg raw chicken boneless breast, cubed
 - 2 Tsp garlic powder
 - 2 Tsp red chili powder
@@ -39,7 +40,7 @@ Cook potatoes:
 9. 30 g grated Parmigiano Reggiano
 10. 2 Tsp olive oil
 
-* oven bake for air fry for 20-22 mins till golden brown
+oven bake for air fry for 20-22 mins till golden brown
 
 Creamy sauce:
 - 200g fat-free cottage cheese, blended
