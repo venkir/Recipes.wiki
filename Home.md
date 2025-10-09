@@ -1,7 +1,7 @@
 Welcome to the Recipes wiki!
 
 ## Misc
-* [[Teeth Whitening]]
+* [[Whitening]]
 
 ## Spice Powders
 * [[Peri Peri Powder]]
