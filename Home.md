@@ -10,6 +10,7 @@ Welcome to the Recipes wiki!
 
 ## Chutneys
 * [[Cilantro Yogurt Chutney]]
+* [[Creamy Chilli lime sauce]]
 
 
 ### High-Protein Low Carb Breakfast - By Wellness and Vitality (LinkedIn)
