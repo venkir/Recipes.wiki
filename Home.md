@@ -1,5 +1,8 @@
 Welcome to the Recipes wiki!
 
+## Misc
+* [[Teeth Whitening]]
+
 ## Spice Powders
 * [[Peri Peri Powder]]
 * [[Home made high protein wrap]]
