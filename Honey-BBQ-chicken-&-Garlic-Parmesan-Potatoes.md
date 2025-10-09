@@ -54,11 +54,3 @@ In a plate, serve the potatoes in creamy sauce, add the BBQ chicken, and add cor
 
 
 
-
-
-
-
-
-4. Lower the heat
-
-
