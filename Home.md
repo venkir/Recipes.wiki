@@ -16,6 +16,7 @@ Welcome to the Recipes wiki!
 * [[Breakfast Kiech]]
 * [[High Protein Salmon Wrap]]
 * [[Honey BBQ chicken & Garlic Parmesan Potatoes]]
+* [[Harisa Chicken Bowl with Basmati rice]]
 
 
 ### Breakfast
