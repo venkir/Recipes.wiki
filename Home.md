@@ -15,7 +15,7 @@ Welcome to the Recipes wiki!
 * [[Cast Iron - Tuna Melt]]
 * [[Breakfast Kiech]]
 * [[High Protein Salmon Wrap]]
-* [[Blended cripsy potato parmesan with honey bbq chicken]]
+* [[Honey BBQ chicken & Garlic Parmesan Potatoes]]
 
 
 ### Breakfast
