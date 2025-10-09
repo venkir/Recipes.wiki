@@ -1,4 +1,4 @@
-## Whitening
+## Teeth Whitening
 
 1. In a hot water bowl, add vinegar, and dip your toothbrush in it
 2. Then sprinkle some salt, add toothpaste, and brush. 
