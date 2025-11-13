@@ -75,6 +75,7 @@ This page tracks the Steps for various Dinner items.
 * [[Baked Chicken with Chimicuri seasoning]]
 * [[Chicken Wraps]]
 * [[Eggplant Towers with Ground beef]]
+* [[Soy Infused Roasted Tofu]]
 
 ### Indian Dinners
 
