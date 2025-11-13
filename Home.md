@@ -77,6 +77,7 @@ This page tracks the Steps for various Dinner items.
 
 ### Indian Dinners
 
+* [[Nizami Chicken Dum Curry]]
 * [[Mutton Bhuna Masala]]
 * [[Butter Chicken]]
 * [[Chicken fry street style]]
