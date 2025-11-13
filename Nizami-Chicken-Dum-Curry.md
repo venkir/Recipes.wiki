@@ -1,9 +1,9 @@
 ## Nizami Chicken Dum Curry
 
 Marinate the chicken:
-* Take 1 kg of chicken, thighs, and leg pieces, and clean thoroughly
-* Add yogurt, garlic, and ginger paste
-* Add the following masala: 
+1. Take 1 kg of chicken, thighs, and leg pieces, and clean thoroughly
+2. Add yogurt, garlic, and ginger paste
+3. Add the following masala: 
 
 - Red chilli powder, 
 - Kashmiri chilli powder, 
@@ -13,10 +13,10 @@ Marinate the chicken:
 - Garam masala, 
 - Shahi zeera and Salt
 
-* Add fried onions, green chillis, and coriander leaves
-* Add mint leaves, ghee, and saffron-infused milk
-* add lemon, oil, and mix thoroughly
-* Blend the following into a fine paste:
+4. Add fried onions, green chillis, and coriander leaves
+5. Add mint leaves, ghee, and saffron-infused milk
+6. add lemon, oil, and mix thoroughly
+7. Blend the following into a fine paste:
 
 - Almonds
 - Cashews
