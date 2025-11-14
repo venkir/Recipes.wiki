@@ -25,7 +25,7 @@ Ingredients
 
 * 1 (14-ounce) can diced tomatoes, undrained
 
-* 2 tablespoons finely chopped chipotle chiles in adobo sauce
+* 2 tablespoons finely chopped chipotle chiles in adobo sauce (But La Costeña Chipotle Peppers in Adobo Sauce, 7 oz from Target)
 
 * Water, if needed
 
