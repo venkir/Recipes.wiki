@@ -8,6 +8,9 @@ Welcome to the Recipes wiki!
 * [[Carrot wraps]]
 * [[Brocolliwich]]
 
+## Powerful Morning Detox Drinks
+* [[Morning Detox-1]]
+
 ## Spice Powders
 * [[Peri Peri Powder]]
 * [[Home made high protein wrap]]
