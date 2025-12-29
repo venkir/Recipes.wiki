@@ -3,6 +3,11 @@ Welcome to the Recipes wiki!
 ## Misc
 * [[Whitening]]
 
+## Plant-based Wraps
+* [[Zucchiniwich]]
+* [[Carrot wraps]]
+* [[Brocolliwich]]
+
 ## Spice Powders
 * [[Peri Peri Powder]]
 * [[Home made high protein wrap]]
