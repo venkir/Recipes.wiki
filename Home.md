@@ -10,6 +10,7 @@ Welcome to the Recipes wiki!
 
 ## Powerful Morning Detox Drinks
 * [[Morning Detox-1]]
+* [[Chia lemon drink for constipation]]
 
 ## Spice Powders
 * [[Peri Peri Powder]]
