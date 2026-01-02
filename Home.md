@@ -88,6 +88,7 @@ This page tracks the Steps for various Dinner items.
 
 ### Indian Dinners
 
+* [[Chicken Thecha - Gren Curry]]
 * [[Butter Chicken - Food and Wine]]
 * [[Nizami Chicken Dum Curry]]
 * [[Mutton Bhuna Masala]]
