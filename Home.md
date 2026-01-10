@@ -89,6 +89,7 @@ This page tracks the Steps for various Dinner items.
 
 ### Indian Dinners
 
+* [[Mangalorean Ghee roast]]
 * [[Chicken Thecha - Green Curry]]
 * [[Butter Chicken - Food and Wine]]
 * [[Nizami Chicken Dum Curry]]
