@@ -106,6 +106,7 @@ This page tracks the Steps for various Dinner items.
 * [[Fish Curry]]
 * [[Pepper Chicken]]
 * [[Prawns Pulao]]
+* [[Prawns Ghee Roast - 1kg]]
 * [[Cawliflower Capsicum Sabji]]
 * [[Punjabi Aloo Gobi - Dry]]
 * [[Andhra Chicken Curry - Non coconut style]]
