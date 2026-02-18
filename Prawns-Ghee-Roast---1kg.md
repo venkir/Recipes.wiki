@@ -23,9 +23,10 @@ For the Masala paste:
 7. fennel seeds - 1tbs
 8. coriander seeds - 2 tbs
 9. shredded coconut - 2 tbs
-10. ginger - 2 inches
-11. garlic - 10 -1 2pieces
-12. water
+10. some of the cut onions
+11. ginger - 2 inches
+12. garlic - 10 -1 2pieces
+13. water
 
 For finishing:
 1. Chilli powder - 1tbs
