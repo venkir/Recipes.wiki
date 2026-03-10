@@ -13,7 +13,8 @@
   * and 2 tablespoons of oil. 
 4. Coat the chicken very well, marinate for an hour, or marinate overnight in the fridge. 
 5. Add lime for added sourness if desired. 
-6. Preheat the Air Fry fopr 5 minutes.
-7. Place the chicken breast on a cookie sheet, sprinkle some coriander leaves and Italian herbs for the green color, and grill it at 180°C for 25 minutes. 
+6. Preheat the Air Fry for 5 minutes.
+7. Place the chicken breast on a cookie sheet, sprinkle some coriander leaves and Italian herbs for the green color, 
+  * and grill it at 180°C for 25 minutes. 
 8. Flip the chicken on its side and grill it for some more time until it has got the black char color. 
-9. Remove it, come a little rest, cut it into slices and eat hot. 
+9. Remove it, come a little rest, cut it into slices, and eat it hot. 
