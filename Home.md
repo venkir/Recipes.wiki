@@ -112,6 +112,7 @@ This page tracks the Steps for various Dinner items.
 * [[Andhra Chicken Curry - Non coconut style]]
 * [[Andhra Chicken Fry - Spicy]]
 * [[Goat LIVER Fry:Mom's Recipe]]
+* [[Mutton Gosht - Dum ka]]
 * [[Dhabha Style very red chicken curry]]
 
 ## Biryani
