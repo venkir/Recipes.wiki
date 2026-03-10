@@ -1,8 +1,16 @@
 ## Air Fry - Grilled Chicken Breast
 
 1. Take multiple chicken breasts, clean them, and make cuts on both sides. 
-2. Make cuts in the chicken pieces. Add one teaspoon of ginger garlic paste, one teaspoon of salt, one teaspoon of black pepper, and one teaspoon of red chili flakes. 
-3. Add 1 teaspoon white pepper, 1 teaspoon garlic granules, 1 teaspoon dark soy sauce, 1 teaspoon white vinegar, and 2 tablespoons of oil. 
+2. Make cuts in the chicken pieces. 
+  * Add one teaspoon of ginger garlic paste, 
+  * one teaspoon of salt, 
+  * one teaspoon of black pepper, 
+  * and one teaspoon of red chili flakes. 
+  * Add 1 teaspoon white pepper, 
+  * 1 teaspoon garlic granules, 
+  * 1 teaspoon dark soy sauce, 
+  * 1 teaspoon white vinegar, 
+  * and 2 tablespoons of oil. 
 4. Coat the chicken very well, marinate for an hour, or marinate overnight in the fridge. 
 5. Add lime for added sourness if desired. 
 6. Preheat the Air Fry fopr 5 minutes.
