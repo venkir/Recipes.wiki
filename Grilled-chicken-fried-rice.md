@@ -1,16 +1,16 @@
 ## Grilled chicken fried rice. 
 
 1. In a small grinder, add:
-- 6 cloves of garlic
-- some green chilies
-- coriander seeds
-- cumin seeds
-- black peppercorns
-- Grind into a thick paste with a little water. 
+ - 6 cloves of garlic
+ - some green chilies
+ - coriander seeds
+ - cumin seeds
+ - black peppercorns
+ - Grind into a thick paste with a little water. 
 2. In a bowl, take two cups of curd, and add the ground paste from above. Add some red chili powder and some biryani masala. And mix well to make it into a marinade. Add the chicken and let it rest for at least 30 minutes. 
 3. Take some long-grain basmati rice, wash and soak it for 30 minutes as well. 
 4. In a large saucepan, add some oil. Add some whole spices like:
-- green cardamom
+- green and black cardamom
 - small slivers of cinnamon
 - some cloves
 Let it pop, and then add the marinated chicken. 
