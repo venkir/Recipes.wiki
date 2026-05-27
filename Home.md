@@ -22,7 +22,7 @@ Welcome to the Recipes wiki!
 * [[Creamy Chilli lime sauce]]
 
 
-### High-Protein Low Carb Breakfast - By Wellness and Vitality (LinkedIn)
+### High-Protein Low Carb Dishes - By Wellness and Vitality (LinkedIn)
 #### (https://www.linkedin.com/company/wellness-and-vitalitys/posts/?feedView=all)
 * [[Sweet Potato Brocolli and Grilled Chicken in Oven]]
 * [[Cast Iron - Tuna Melt]]
@@ -30,6 +30,8 @@ Welcome to the Recipes wiki!
 * [[High Protein Salmon Wrap]]
 * [[Honey BBQ chicken & Garlic Parmesan Potatoes]]
 * [[Harisa Chicken Bowl with Basmati rice]]
+* [[High Protein No carb Chicken Dish]]
+
 
 
 ### Breakfast
