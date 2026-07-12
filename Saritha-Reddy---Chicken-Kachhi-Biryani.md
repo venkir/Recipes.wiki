@@ -3,6 +3,7 @@ Preparation:
 1. Marinate chicken with 
   * biryani masala (Store bought. Anything will work)
   * ginger garlic, 
+  * small cut 1 tomato
   * salt, 
   * chili powder, 
   * lemon, 
@@ -17,7 +18,7 @@ Preparation:
   * Drain water, Spread rice on a large piece of tissue paper to dry it out
 
 3. Preheat oven to 450f.
-  * In a biryani dish, heat some ghee and add marinated chicken, add one tomato, 
+  * In a biryani dish, heat some ghee/oil and add marinated chicken
   * Mix well and saute on high flame for 5 mins
   * Get some of the gravy in a cup
   * Add the entire layer of half-cooked rice. 
