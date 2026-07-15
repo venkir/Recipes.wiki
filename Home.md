@@ -16,6 +16,7 @@ Welcome to the Recipes wiki!
 * [[Peri Peri Powder]]
 * [[Home made high protein wrap]]
 * [[Home made high protein bread or hamburger bun]]
+* [[Home made Biryani Masala]]
 
 ## Chutneys
 * [[Cilantro Yogurt Chutney]]
