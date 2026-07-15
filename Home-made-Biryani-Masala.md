@@ -17,8 +17,8 @@
 Just keep them swirling, keep them moving in the pan, and when they are hot
 Remove and transfer them into a plate to let them cool. 
 
-* Add 1 tsp. of turmeric powder 
+* 1 tsp Kasuri methi leaves
+* 1 tsp. of turmeric powder 
 * 1/2 a nutmeg grated
-1 tsp of turmeric powder 
 
 Mix all and grind them in a dry mixer.
