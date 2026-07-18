@@ -118,6 +118,7 @@ This page tracks the Steps for various Dinner items.
 * [[Goat LIVER Fry:Mom's Recipe]]
 * [[Mutton Gosht - Dum ka]]
 * [[Dhabha Style very red chicken curry]]
+* [[Mutton Kadai]]
 
 ## Biryani
 * [[Saritha Reddy - Chicken Kachhi Biryani]]
