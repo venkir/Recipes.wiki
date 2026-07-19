@@ -2,22 +2,28 @@
 
 1. Heat a saucepan so it’s hot and dry
 2. Add some 
-  * cloves, 
-  * black pepper, 
-  * methi, 
-  * little bit of zeera, 
-  * coriander seeds, 
-  * saunf and dry fry them and let it cool, grind it into a powder
+  * fenegreek saeeds - 15
+  * cumin seeds - 1/2 tsp, 
+  * black pepper - 1 tsp, 
+  * cinnamon sticl - 1 inch
+  * green cardamon - 2
+  * cloves - 5, 
+  * coriander seeds - 2tbs, 
+  * saunf - 1tsp
+  * and dry fry them and let it cool, grind it into a powder
 
 3. In a wet grinder, 
-  * 6 soaked red chilies, 
-  * garlic, 
-  * ginger, 
-  * tamarind, 
+  * 8 red chilies - soaked in hot water for 10 mins, 
+  * byadagi red chillis - 15
+  * guntur red chills - 8
+  * garlic - 12, 
+  * ginger - 1/2 inch, 
+  * tamarind - small piece, 
   * 4 soaked cashews, 
-  * and a dry roasted masala above and grind hem into a fine red paste
+  * add some turmeric
+  * and add the  dry roasted masala above and grind hem into a fine red paste
 
-4. To marinate the chicken, add some curd, salt, turmeric powder, and keep for 15 to 20 minutes
+4. To marinate the chicken, Add 2 big spoons of curd, salt, turmeric powder, and kashmiri chilli powder keep for 15 to 20 minutes
 
 5. Preparation:
 
